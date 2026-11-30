@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Refugio — Trabajo Final</title>
+  <!-- Bootstrap 5 para estructura, grilla y componentes interactivos -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- CSS personalizado para estética y ajustes puntuales -->
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body id="top">
+
+  <!-- Menú que se adapta a distintos tamaños de pantalla con enlaces a las secciones -->
+  <nav class="navbar navbar-expand-lg navbar-dark barra-menu">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#juegos">Juegos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tematica">Temática</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proceso">Proceso</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Portada con acceso directo a ambas aplicaciones de p5.js -->
+  <header class="py-5 border-bottom">
+    <div class="container">
+      <h1>El Refugio</h1>
+      <p>Trabajo final de la comisión desarrollado en p5.js: aventura gráfica interactiva y videojuego.</p>
+      <a href="tpfinalparte1/index.html" target="_blank" class="btn btn-rojo me-2">Aventura Gráfica</a>
+      <a href="tpfinalparte2/index.html" target="_blank" class="btn btn-outline-light">Videojuego</a>
+    </div>
+  </header>
+
+  <main class="container py-3">
+
+    <!-- Acceso directo a la aventura gráfica y al videojuego -->
+    <section id="juegos" class="caja-seccion">
+      <h2>Acceso a los proyectos</h2>
+      <p>Entrá directo a las aplicaciones hechas en p5.js:</p>
+      <ul>
+        <li>
+          <strong>Aventura Gráfica:</strong> es una historia interactiva de 18 pantallas ambientada en una ciudad abandonada donde Emma y Nicolás buscan un refugio seguro usando pistas y frecuencias de radio. Vas tomando decisiones en el recorrido y podés llegar a tres finales distintos.
+          <br>
+          <a href="tpfinalparte1/index.html" target="_blank" class="btn btn-rojo btn-sm mt-2">Jugar Aventura Gráfica</a>
+        </li>
+        <li class="mt-4">
+          <strong>Videojuego:</strong> es una dinámica de escape en tres carriles donde tenés que esquivar enemigos moviéndote para los costados para avanzar y lograr llegar a la casa abandonada.
+          <br>
+          <a href="tpfinalparte2/index.html" target="_blank" class="btn btn-rojo btn-sm mt-2">Jugar Videojuego</a>
+        </li>
+      </ul>
+      <div class="text-end mt-2">
+        <a href="#top" class="volver-arriba">↑ Subir</a>
+      </div>
+    </section>
+
+    <!-- Temática e inspiración del proyecto -->
+    <section id="tematica" class="caja-seccion">
+      <h2>Temática</h2>
+      <p>
+        Nos basamos en el suspenso de la película "Un lugar en silencio". La historia transcurre en una ciudad abandonada tras la aparición de criaturas raras, donde Emma y Nicolás intentan llegar a un refugio seguro siguiendo pistas y frecuencias de radio. A lo largo de la travesía tienen que moverse con cuidado y tomar decisiones clave para sobrevivir y escapar de los peligros del entorno.
+      </p>
+      <p>
+        El estilo sigue la estética oscura y desgastada como utilizamos en el tp1 y tp2, con clima de suspenso.
+      </p>
+      <div class="text-end mt-2">
+        <a href="#top" class="volver-arriba">↑ Subir</a>
+      </div>
+    </section>
+
+    <!-- Proceso de producción -->
+    <section id="proceso" class="caja-seccion">
+      <h2>Proceso de producción</h2>
+      <p>
+        Primero pensamos ideas y opciones, y después se nos ocurrió llevarlo hacia el clima de "Un lugar en silencio", una idea que nos gustó enseguida. A partir de ahí buscamos imágenes, tipografías y sprites, y empezamos a armar el código de la aventura gráfica definiendo qué opciones íbamos a poner.
+      </p>
+      <p>
+        Más adelante buscamos imágenes y desarrollamos el videojuego tipo runner, manteniendo siempre la misma estética.
+      </p>
+      <div class="text-end mt-2">
+        <a href="#top" class="volver-arriba">↑ Subir</a>
+      </div>
+    </section>
+
+    <!-- Integrantes con desplegable de Bootstrap (collapse) -->
+    <section id="equipo" class="caja-seccion">
+      <h2>Integrantes del equipo</h2>
+      <div class="row g-3 mt-1 align-items-start">
+        <div class="col-md-6">
+          <div class="tarjeta-equipo">
+            <button class="btn-integrante" type="button" data-bs-toggle="collapse" data-bs-target="#info-josefina" aria-expanded="false" aria-controls="info-josefina">
+              <span>Josefina Balda</span>
+              <span class="flecha-equipo">▾</span>
+            </button>
+            <div class="collapse" id="info-josefina">
+              <div class="detalle-equipo">
+                <span class="etiqueta-equipo">Rol</span>
+                <p class="mb-0">Diseño y desarrollo del código</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="tarjeta-equipo">
+            <button class="btn-integrante" type="button" data-bs-toggle="collapse" data-bs-target="#info-juana" aria-expanded="false" aria-controls="info-juana">
+              <span>Juana Burgos</span>
+              <span class="flecha-equipo">▾</span>
+            </button>
+            <div class="collapse" id="info-juana">
+              <div class="detalle-equipo">
+                <span class="etiqueta-equipo">Rol</span>
+                <p class="mb-0">Diseño y desarrollo del código</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-end mt-3">
+        <a href="#top" class="volver-arriba">↑ Subir</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="py-3 border-top text-center">
+    <p class="mb-0">El Refugio · Trabajo Final · Comisión 2</p>
+  </footer>
+
+  <!-- Script de Bootstrap para que funcionen el menú y los desplegables -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+```[cite: 2]
